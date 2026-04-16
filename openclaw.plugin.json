@@ -1,0 +1,12 @@
+{
+  "id": "asep-voice-assistant",
+  "name": "Asep Voice System",
+  "version": "1.0.0",
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./src/index.ts"],
+    "compat": {
+      "pluginApi": ">=2026.3.24"
+    }
+  }
+}

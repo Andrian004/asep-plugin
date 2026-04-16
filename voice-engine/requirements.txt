@@ -1,0 +1,16 @@
+# Mesin Transkripsi (STT) - Cepat dan Akurat
+faster-whisper>=1.0.0
+
+# Input/Output Audio
+sounddevice>=0.4.6
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Library untuk mengolah file audio WAV
+# wave
+
+# Opsional: Jika ingin melakukan kontrol keyboard via Python
+pynput>=1.7.6
+
+# Wrapper untuk Piper TTS (Jika ingin install via pip)
+# piper-tts>=1.2.0
