@@ -3,8 +3,15 @@
   "name": "Asep Voice System",
   "version": "1.0.0",
   "type": "module",
+
+  "configSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+
   "openclaw": {
-    "extensions": ["./src/index.ts"],
+    "extensions": ["./src/index.js"],
     "compat": {
       "pluginApi": ">=2026.3.24"
     }

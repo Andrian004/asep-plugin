@@ -1,2 +1,8 @@
 node_modules/
 package-lock.json
+voice-engine/__pycache__/*
+voice-engine/output.wav
+src/index.js
+src/index.js.map
+src/index.d.ts.map
+src/index.d.ts

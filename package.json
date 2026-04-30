@@ -1,13 +1,22 @@
 {
   "name": "asep-plugin",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Asep Voice Assistant Plugin for OpenClaw",
+  "main": "src/index.js",
   "type": "module",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "openclaw": {
+    "extensions": ["./src/index.js"],
+    "configSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    }
   },
-  "keywords": [],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
+  },
+  "keywords": ["openclaw", "plugin", "voice"],
   "author": "",
   "license": "ISC",
   "devDependencies": {
@@ -15,7 +24,6 @@
     "typescript": "^6.0.2"
   },
   "dependencies": {
-    "child_process": "^1.0.2",
     "node-global-key-listener": "^0.3.0"
   }
 }
